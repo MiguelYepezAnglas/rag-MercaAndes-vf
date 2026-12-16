@@ -1,0 +1,14 @@
+[theme]
+base = "dark"
+primaryColor = "#FF3D9A"
+backgroundColor = "#120B2E"
+secondaryBackgroundColor = "#1E1448"
+textColor = "#F3EEFF"
+borderColor = "#43318A"
+linkColor = "#35E0F2"
+font = "Sora:https://fonts.googleapis.com/css2?family=Sora:wght@400;600&display=swap, sans-serif"
+headingFont = "Chakra Petch:https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&display=swap, sans-serif"
+baseRadius = "small"
+
+[theme.sidebar]
+backgroundColor = "#0C0722"
